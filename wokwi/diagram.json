@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "author": "Radio DIY ESP32-S3 - mock",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-esp32-s3-devkitc-1", "id": "esp", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-ili9341", "id": "lcd1", "top": -140, "left": 260, "attrs": {} },
+    { "type": "wokwi-ky-040", "id": "encVol", "top": 230, "left": 250, "attrs": {} },
+    { "type": "wokwi-ky-040", "id": "encTune", "top": 230, "left": 380, "attrs": {} },
+    { "type": "wokwi-pushbutton", "id": "btnSrc", "top": 380, "left": 250, "attrs": { "color": "green", "label": "SRC" } },
+    { "type": "wokwi-pushbutton", "id": "btnPrev", "top": 380, "left": 320, "attrs": { "color": "blue", "label": "PREV" } },
+    { "type": "wokwi-pushbutton", "id": "btnNext", "top": 380, "left": 390, "attrs": { "color": "blue", "label": "NEXT" } },
+    { "type": "wokwi-pushbutton", "id": "btnMenu", "top": 380, "left": 460, "attrs": { "color": "yellow", "label": "MENU" } }
+  ],
+  "connections": [
+    [ "esp:TX", "$serialMonitor:RX", "", [] ],
+    [ "esp:RX", "$serialMonitor:TX", "", [] ],
+
+    [ "lcd1:VCC", "esp:5V", "red", [] ],
+    [ "lcd1:GND", "esp:GND.2", "black", [] ],
+    [ "lcd1:CS", "esp:15", "yellow", [] ],
+    [ "lcd1:RST", "esp:4", "gray", [] ],
+    [ "lcd1:D/C", "esp:2", "orange", [] ],
+    [ "lcd1:MOSI", "esp:11", "purple", [] ],
+    [ "lcd1:SCK", "esp:12", "blue", [] ],
+    [ "lcd1:LED", "esp:6", "green", [] ],
+    [ "lcd1:MISO", "esp:13", "white", [] ],
+
+    [ "encVol:CLK", "esp:16", "green", [] ],
+    [ "encVol:DT", "esp:17", "blue", [] ],
+    [ "encVol:SW", "esp:18", "yellow", [] ],
+    [ "encVol:GND", "esp:GND.2", "black", [] ],
+
+    [ "encTune:CLK", "esp:8", "green", [] ],
+    [ "encTune:DT", "esp:9", "blue", [] ],
+    [ "encTune:SW", "esp:10", "yellow", [] ],
+    [ "encTune:GND", "esp:GND.2", "black", [] ],
+
+    [ "btnSrc:1.l", "esp:21", "green", [] ],
+    [ "btnSrc:2.l", "esp:GND.2", "black", [] ],
+    [ "btnPrev:1.l", "esp:47", "blue", [] ],
+    [ "btnPrev:2.l", "esp:GND.2", "black", [] ],
+    [ "btnNext:1.l", "esp:48", "blue", [] ],
+    [ "btnNext:2.l", "esp:GND.2", "black", [] ],
+    [ "btnMenu:1.l", "esp:1", "yellow", [] ],
+    [ "btnMenu:2.l", "esp:GND.2", "black", [] ]
+  ],
+  "dependencies": {}
+}
