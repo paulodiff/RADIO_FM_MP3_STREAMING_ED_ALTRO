@@ -11,9 +11,9 @@
 
 - ESP32 
 - FM con memorizzazione delle stazioni e visualizzazione RDS
-- Lettore MP3 e FLAC da MicroSD o USB con visualizzazione a display delle info
+- Lettore MP3 e FLAC da MicroSD con visualizzazione a display delle info
 - Streaming Internet
-- Programmazione della registrazione dello streaming su MicroSD o USB ad alta qualità
+- Programmazione della registrazione dello streaming su MicroSD ad alta qualità
 - Display TFT ampio 4 o più pollici (touch non necessario)
 - Controlli con encoder (pomelli girevoli) e pulsanti
 - Realizzazione su breadboard 
@@ -39,6 +39,11 @@
 # Prima ipotesi
 
 Valuta il progetto, elenca le criticità e le eventuali funzioni evolutive.
+
+
+# Seconta ipotesi
+
+Valuta l'architettura sofware con FreeRTOS
 
 
 # Caratteristiche
